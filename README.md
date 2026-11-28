@@ -9,6 +9,12 @@
   Developed by <strong>Vektis Game</strong> · Unity <code>6000.6.0f1</code> · Android
 </p>
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.ucgen6.kitchenofspace">
+    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+  </a>
+</p>
+
 ---
 
 ## Overview
